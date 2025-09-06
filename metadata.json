@@ -1,0 +1,5 @@
+{
+  "name": "Papa Vanz Image Fusion",
+  "description": "An application that uses the 'gemini-2.5-flash-image-preview' model (Nano Banana) to edit one or two images based on a user-provided text prompt. Upload your images, describe the change, and see the magic happen.",
+  "requestFramePermissions": []
+}
